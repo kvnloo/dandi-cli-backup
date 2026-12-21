@@ -85,6 +85,13 @@ class UnknownAssetError(ValueError):
     pass
 
 
+class NWBZarrReadError(RuntimeError):
+    """An NWB file stored as Zarr cannot be read here, as hdmf-zarr >= 0.14 is
+    not installed"""
+
+    pass
+
+
 class HTTP404Error(requests.HTTPError):
     pass
 

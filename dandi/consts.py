@@ -203,6 +203,9 @@ ZARR_EXTENSIONS = [".ngff", ".zarr"]
 #: Extensions of NWB files
 NWB_EXTENSIONS = (".nwb",)
 
+#: Extension of NWB files stored as Zarr, which are directories
+NWB_ZARR_EXTENSION = ".nwb.zarr"
+
 #: Regular expression matching the paths of NWB files, for `find_files()`
 NWB_FILE_REGEX = rf"({'|'.join(map(re.escape, NWB_EXTENSIONS))})\Z"
 
